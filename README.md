@@ -55,6 +55,38 @@ Machine_Learning/
 └── Wine Predictor case study/
 ```
 
+## Installation and Setup
+
+### 1. Clone the Repository
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
+
+### 2. Navigate to the Project Folder
+
+```bash
+cd Machine_Learning
+```
+
+### 3. Install Required Libraries
+
+Install all the required Python libraries using:
+
+```bash
+pip install -r requirements.txt
+```
+
+### 4. Run a Python Program
+
+For example:
+
+```bash
+python Case_Study_01_Ball_Classification/BallClassification.py
+```
+
+**Note:** Make sure Python and pip are installed on your system before running these commands.
+
 ## Learning Objectives
 
 - Understand the fundamentals of Machine Learning.
